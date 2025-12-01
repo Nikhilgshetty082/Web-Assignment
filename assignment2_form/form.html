@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form action="submit.php" method="post" onsubmit="return validateForm()">
+        
+        <p>
+            <label>Full Name:</label><br>
+            <input type="text" name="name" required>
+        </p>
+
+        <p>
+            <label>Email Address:</label><br>
+            <input type="email" name="email" required>
+        </p>
+
+        <p>
+            <label>Mobile Number:</label><br>
+            <input type="text" name="phone" required>
+        </p>
+
+        <p>
+            <label>Gender:</label><br>
+            <input type="radio" name="gender" value="Male" required> Male
+            <input type="radio" name="gender" value="Female"> Female
+        </p>
+
+        <p>
+            <label>Course Applying For:</label><br>
+            <select name="course" required>
+                <option value="">-- Select --</option>
+                <option>B.E</option>
+                <option>BCA</option>
+                <option>BSc</option>
+                <option>MCA</option>
+            </select>
+        </p>
+
+        <p>
+            <label>Address:</label><br>
+            <textarea name="address" rows="4" required></textarea>
+        </p>
+
+        <p>
+            <button type="submit">Submit Application</button>
+        </p>
+
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
